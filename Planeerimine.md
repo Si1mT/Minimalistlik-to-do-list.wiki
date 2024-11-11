@@ -1,0 +1,1 @@
+Planeerimise vaates saab ülesannete järjestusest näha kuupäeva põhjal.
