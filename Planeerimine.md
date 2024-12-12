@@ -1,1 +1,20 @@
-Planeerimise vaates saab ülesannete järjestust näha kuupäeva põhjal.
+Planeeritud sündmused
+Projekti kirjeldus
+Planeeritud sündmuste leht võimaldab kasutajatel lisada, kustutada ja hallata sündmusi. Lisaks saab kasutaja vahetada veebilehe teemat (hele või tume), pakkudes kohandatavat ja mugavat kasutuskogemust.
+
+Funktsioonid
+Sündmuse lisamine:
+Sisesta sündmuse nimi ja kellaaeg.
+Vajuta nupule "Lisa", et lisada sündmus loendisse.
+Sündmuse kustutamine:
+Vajuta "Kustuta" sündmuse kõrval, et see eemaldada.
+Teema vahetamine:
+Kasutaja saab vahetada hele ja tumeda teema vahel, vajutades nupule "Vaheta teema".
+Intuitiivne disain:
+Veebilehe välimus on minimalistlik ja kergesti kasutatav.
+Projekti struktuur
+Failide struktuur:
+
+planeeritud_sundmused.html: HTML-fail, mis määratleb lehe struktuuri.
+style.css: CSS-fail, mis sisaldab lehe kujunduse ja teemade stiile.
+script.js: JavaScript-fail sündmuste lisamise, kustutamise ja teemavahetuse loogika jaoks.
